@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beranda | Portofolio Aleea Carisa</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style> body { font-family: 'Poppins', sans-serif; } </style>
+    <script>
+        tailwind.config = {
+            theme: { extend: { colors: { primary: '#00A884' } } }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 text-gray-800 flex flex-col min-h-screen">
+
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold tracking-wider text-gray-900">
+                PORTOFOLIO
+            </div>
+            <ul class="hidden md:flex space-x-1 text-sm font-bold uppercase tracking-wide">
+                <li><a href="index.html" class="px-4 py-2 hover:text-primary transition">Home</a></li>
+                <li><a href="profil.html" class="px-4 py-2 hover:text-primary transition">Profil & Keahlian</a></li>
+                <li><a href="swebok.html" class="px-4 py-2 hover:text-primary transition">SWEBOK</a></li>
+                <li><a href="project.html" class="px-4 py-2 hover:text-primary transition">Project KP</a></li>
+                <li><a href="konsep.html" class="px-4 py-2 hover:text-primary transition">Konsep Inti</a></li>
+                <li><a href="strategi.html" class="px-4 py-2 bg-primary text-white rounded shadow-md ">Analisis Strategi</a></li>
+                <li><a href="kontak.html" class="px-4 py-2 hover:text-primary transition">Kontak</a></li>
+            </ul>
+        </div>
+    </nav>
+    <main class="container mx-auto px-6 py-10">
+    <h1 class="text-3xl font-bold mb-8 text-gray-800 border-b pb-4">Analisis Strategis Bisnis Diri</h1>
+
+    <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+        <span class="w-8 h-8 bg-blue-600 text-white rounded-full flex items-center justify-center text-sm mr-3">1</span>
+        Analisis SWOT
+    </h2>
+    
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-16">
+        <div class="bg-blue-50 p-6 rounded-lg border border-blue-200">
+            <h3 class="font-bold text-blue-800 mb-3 text-lg">Strengths (Kekuatan)</h3>
+            <ul class="space-y-2 text-sm text-gray-700 list-disc ml-4">
+                <li>Adaptasi tinggi terhadap teknologi baru & AI.</li>
+                <li>Gaya belajar metodis dan reflektif.</li>
+                <li>Komitmen pada dokumentasi prinsip 7C.</li>
+            </ul>
+        </div>
+        
+        <div class="bg-red-50 p-6 rounded-lg border border-red-200">
+            <h3 class="font-bold text-red-800 mb-3 text-lg">Weaknesses (Kelemahan)</h3>
+            <ul class="space-y-2 text-sm text-gray-700 list-disc ml-4">
+               <li>Perfeksionisme yang memperlambat progres.</li>
+                <li>Masih tahap eksplorasi framework.</li>
+                <li>Kurang pengalaman CI/CD & Deployment.</li>
+            </ul>
+        </div>
+        
+        <div class="bg-green-50 p-6 rounded-lg border border-green-200">
+            <h3 class="font-bold text-green-800 mb-3 text-lg">Opportunities (Peluang)</h3>
+            <ul class="space-y-2 text-sm text-gray-700 list-disc ml-4">
+                <li>Tren teknologi AI & komunikasi digital.</li>
+                <li>Dukungan komunitas Open-source.</li>
+                <li>KP sebagai validasi ide skripsi.</li>
+            </ul>
+        </div>
+        
+        <div class="bg-yellow-50 p-6 rounded-lg border border-yellow-200">
+            <h3 class="font-bold text-yellow-800 mb-3 text-lg">Threats (Ancaman)</h3>
+            <ul class="space-y-2 text-sm text-gray-700 list-disc ml-4">
+                <li>Teknologi yang cepat usang.</li>
+                <li>Persaingan topik populer (AI/IoT).</li>
+                <li>Risiko orisinalitas karya.</li>
+            </ul>
+        </div>
+    </div>
+
+    <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+        <span class="w-8 h-8 bg-purple-600 text-white rounded-full flex items-center justify-center text-sm mr-3">2</span>
+        Porter's Five Forces
+    </h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="p-6 border rounded-lg hover:shadow-lg transition">
+            <h4 class="font-bold text-gray-800 mb-2">Rivalry (Pesaing)</h4>
+            <p class="text-sm text-gray-600">Hindari topik generik ("aplikasi absensi"). Fokus pada pembeda unik: AI + Inklusivitas.</p>
+        </div>
+        <div class="p-6 border rounded-lg hover:shadow-lg transition">
+            <h4 class="font-bold text-gray-800 mb-2">Supplier Power</h4>
+            <p class="text-sm text-gray-600">Bangun hubungan baik dengan Dosen & pilih tools yang mendukung integrasi AI (Firebase/Node-RED).</p>
+        </div>
+        <div class="p-6 border rounded-lg hover:shadow-lg transition">
+            <h4 class="font-bold text-gray-800 mb-2">New Entrants</h4>
+            <p class="text-sm text-gray-600">Dokumentasikan insight KP dengan baik agar skripsi memiliki nilai historis yang sulit ditiru mahasiswa baru.</p>
+        </div>
+    </div>
+</main>
